@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "mycelium-expanded",
+	"version": "${version}",
+	"name": "Mycelium Expanded",
+	"description": "Mycelium is a carbon-based lifeform that is thriving in the real world! Why shouldn't it thrive in Minecraft?",
+	"authors": [
+		"Davidson"
+	],
+	"contact": {
+		"homepage": "https://fabricmc.net/",
+		"sources": "https://github.com/FabricMC/fabric-example-mod"
+	},
+	"license": "MIT",
+	"icon": "assets/mycelium-expanded/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.davidson.myceliumexpanded.MyceliumExpanded"
+		],
+		"fabric-datagen": [
+			"com.davidson.myceliumexpanded.MyceliumExpandedDataGenerator"
+		],
+        "client": [
+          "com.davidson.myceliumexpanded.MyceliumExpandedClient"
+        ]
+	},
+	"mixins": [
+		"mycelium-expanded.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.21.11",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
